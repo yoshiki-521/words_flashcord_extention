@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flashcards</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 10px;
+      width: 300px;
+      height: 500px;
+      overflow-y: auto;
+      background: #f7f9fc;
+    }
+
+    #sort-order {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 4px;
+    }
+
+    h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .card {
+      margin-bottom: 15px;
+      padding: 15px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .word {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .definition {
+      font-size: 16px;
+      color: #444;
+    }
+
+    .delete-btn {
+    float: right;
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #888;
+  }
+  .delete-btn:hover {
+    color: red;
+  }
+
+  .synonyms {
+  font-size: 18px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+  </style>
+</head>
+<body>
+  <h3>Flashcards</h3>
+  <select id="sort-order">
+    <option value="newest">Newest First</option>
+    <option value="oldest">Oldest First</option>
+    <option value="alphabetical">Alphabetical</option>
+  </select>
+  <div id="cards"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
